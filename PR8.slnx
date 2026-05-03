@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ex_1/ex_1.csproj" />
+  <Project Path="ex_2/ex_2.csproj" />
+  <Project Path="ex_3/ex_3.csproj" />
+  <Project Path="ex_4/ex_4.csproj" />
+  <Project Path="var_8_console/var_8_console.csproj" Id="9fb2e5c7-ac8e-456c-a022-d699a62128d4" />
+  <Project Path="var_8_forms/var_8_forms.csproj" Id="e0dfc156-5b62-456b-abb3-2be6fc0c57e6" />
+</Solution>

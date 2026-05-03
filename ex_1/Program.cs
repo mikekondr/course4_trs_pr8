@@ -16,6 +16,7 @@ namespace ex_1
             Console.WriteLine("Метод виконується асинхронно");
             Test();
             Console.WriteLine("Продовжується робота методу Main");
+            Console.ReadLine();
         }
         
         static async void Test()
